@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal portfolio built with HTML, CSS, JavaScript, and JSON.">
+<title>Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="#home" id="brand"></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Switch to dark mode">Dark</button>
+</header>
+<main id="main">
+  <p id="status" class="status" role="status"><span class="spinner" aria-hidden="true"></span>Loading portfolio...</p>
+  <div id="app" hidden>
+    <section id="home" class="hero" aria-labelledby="heroName"></section>
+    <section id="about" aria-labelledby="aboutH"><h2 id="aboutH">About me</h2><div id="aboutBody" class="about"></div><div id="stats" class="stats"></div></section>
+    <section id="skills" class="band" aria-labelledby="skillsH"><h2 id="skillsH">Skills</h2><div id="skillsList" class="grid"></div></section>
+    <section id="projects" aria-labelledby="projectsH"><h2 id="projectsH">Projects</h2><div id="filters" class="filters" role="group" aria-label="Filter projects by technology"></div><div id="projectList" class="grid"></div></section>
+    <section id="education" aria-labelledby="eduH"><h2 id="eduH">Education</h2><div id="eduList" class="grid"></div></section>
+    <section id="contact" class="band" aria-labelledby="contactH"><h2 id="contactH">Contact</h2><div id="contactBody" class="contact"></div></section>
+  </div>
+</main>
+<footer id="footer" class="site-footer band"></footer>
+<button id="toTop" class="to-top" aria-label="Back to top" hidden>Top</button>
+<script src="js/script.js"></script>
+</body>
+</html>
